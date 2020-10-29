@@ -14,7 +14,12 @@
 >> About the repo
 >
 >> About structured journalism - (provide internal and external resources)
+>
 >> How to use this Repo
+>
 >> Projects overview
+>
 >> Getting started
->> Link to resource groups 
+>
+>> Link to resource groups
+>
