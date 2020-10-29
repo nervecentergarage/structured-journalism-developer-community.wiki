@@ -1,6 +1,6 @@
-### Retrospective - Oct 28th 2020 
+### Oct 28th 2020 
 
-##### Based on the work done so far, the team has made the following observations and have added future tasks to improve on the current workflow :
+#### Based on the work done so far, the team has made the following observations and have added future tasks to improve on the current workflow :
 
 ###### Founder
 
@@ -12,6 +12,7 @@
  > Update the following sections in the Readme :
 >
 >> About the repo
+>
 >> About structured journalism - (provide internal and external resources)
 >> How to use this Repo
 >> Projects overview
