@@ -4,7 +4,7 @@ Welcome to the structured-journalism-developer-community wiki!
   Journalism is shaping up to be more customer oriented and we are working towards bringing that change. 
   We will update this page as we go but for now, go ahead and read the new ways of news !
 
-  [![BBC ideas](https://github.com/nervecentergarage/structured-journalism-developer-community/blob/main/Images/Structured%20Journalism.jpg)](https://youtu.be/5USw_7MKooU)
+  [![BBC ideas](https://github.com/nervecentergarage/structured-journalism-developer-community/blob/main/Images/news.png)](https://youtu.be/5USw_7MKooU)
  
 + Here we provide information on the wiki links on structured journalism and its related work.
 
