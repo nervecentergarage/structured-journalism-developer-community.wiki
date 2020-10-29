@@ -4,6 +4,7 @@ A series of lo-fi and fully functional prototypes for mobile devices that addres
 
 # Atomised News
 
+[![Atomised News](https://github.com/nervecentergarage/structured-journalism-developer-community/blob/main/Images/Atomic.jpg)](https://www.youtube.com/watch?v=RU_xakC-QPc&ab_channel=BBCResearch%26Development)
 In the short-term, we want to create audience-facing prototypes exploring several ways to draw our audience to news stories – make them more personal and relevant.
 Our long-term vision is for news to be tailored to the individual by being delivered in different formats depending on devices, location, lifestyle, age, and preferences by using object-based broadcasting components.[Learn more](https://www.bbc.co.uk/rd/work_streams/atomised-news).
 
