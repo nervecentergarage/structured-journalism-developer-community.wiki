@@ -6,8 +6,7 @@
 
 - Looking at various OSS repositories on Github has given us a fair share of how they get organized on Github and how inviting "contributors" to the repo is a good idea.
 - We observed that having a well-elaborated "Readme" file on the repository is basis of a good repository. So we have added that in the improvement plan below.
-- A wiki page on Github should also be added to inform our readers about the domain we are working on. This step will take care of the non-technical readers who are curious about this domain and it's possibilities.
-- Further plans to improve the repository with 
+- A wiki page on Github should also be added to inform our readers about the domain we are working on. This step will take care of the non-technical readers who are curious about this domain and it's possibilities. 
 - Here are the improvement plans for the observations made above
  > Update the following sections in the Readme :
 >
