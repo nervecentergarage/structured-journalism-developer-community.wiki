@@ -1,8 +1,72 @@
 Welcome to the structured-journalism-developer-community wiki!
+# Contents:
+### 1. What is Journalism?
+### 2. How does Journalism work?
+### 3. Challenges in Journalism
+### 4. Future of Journalism: Structured Journalism
 
-+ We are a group of Tech-enthusiasts looking forward to change how and what reaches to you through shaping your news feed!
-  Journalism is shaping up to be more customer oriented and we are working towards bringing that change. 
-  We will update this page as we go but for now, go ahead and read the new ways of news !
+
+## What is Journalism?
+
+Journalism is the way of communicating with the different communities of people about things that happened across different places that they might not hear/know about it.
+
+Journalism comes in several different forms:
+
+### I. News
+
+A. Breaking news: Telling about an event as it happens.
+B. Feature stories: A detailed look at something interesting that's not breaking news.
+C. Enterprise or Investigative stories: Stories that uncover information that few people knew.
+
+### II. Opinion
+
+A. Editorials: Unsigned articles that express a publication's opinion.
+B. Columns: Signed articles that express the writer's reporting and his conclusions.
+C. Reviews: Such as concert, restaurant, or movie reviews.
+
+### Online, journalism can come in the forms listed below, as well as:
+
+Blogs: Online diaries kept by individuals or small groups.
+Discussion boards: Online question and answer pages where anyone can participate.
+Wikis: Articles that any reader can add to or change.
+
+The best journalism is easy to read, and just sounds like a nice, smart person telling you something interesting.[Source](https://www.robertniles.com/journalism/)
+
+## Challenges in Journalism
+
+Some of the evolving changes in the field of journalism are – 
+
+1. Content has to be produced for multiple platforms – Printed version, web version and if necessary then blog version. 
+
+2. A news needs to be covered and updated at jet speed competing with global news agencies and other electronic or digital media platforms. ‘Breaking news’ is the need of the hour. 
+
+3. Social media is of utmost importance. An incident that might not look that important otherwise may become a trending topic on social media. Things go viral at the speed of light and one has to get comfortable with the speed and trends of social media. 
+
+4. News no longer is associated directly with the newsmakers. Now there are a lot of middlemen who handle the communications of their clients. They are PRs or celebrity managers and it becomes often important to cater to their needs also. Meeting their unending demands may come across as a difficult task. 
+
+5. Lastly, the newsroom is much more chaotic now. With numerous amounts of press releases pouring in from different sources, it’s essential that a journalist understands how to screen the important ones out of them. Picking the right news for your coverage or headline and touching the pulse of your audience is an art that journalists now need to become experts on. [SOURCE](https://yourstory.com/mystory/trends-challenges-in-journalism-media-industry-is--h9bq0nmhrv)
+
+**_Apart from the above challenges, some other areas have also been revealed and statistics been attached below._**
+
+**Getting it right vs. getting it first**. 51% said, “‘getting it right’ was most important to their [media] organization”; followed by “revenue” (34%), “exclusivity” (10%), and “being first to publish” (5%).
+
+**The potential performance of a story after its published matters**. “65% of journalists said audience metrics have changed the way they evaluate stories”; additionally, “43% of journalists globally reported their organization’s primary measure of success for their content is readership or viewers.”
+
+**The volume of work**. “More than 1/3 of journalists globally publish more than seven articles a week”; and “42% of respondents work on stories no more than a day in advance.”
+
+**The atmospherics of trust**. When “asked journalists if the public lost or gained trust in the media over the last year, 63% feel the public lost trust. While this is still high, it’s the lowest it’s been in years.” [Note: it looks to me like the structure of this question changed from last year, which was a 5 point Likert scale].
+
+**A deluge of pitches**. “75% of journalists say fewer than a quarter of the pitches they receive are relevant or useful.”[SOURCE](https://www.swordandthescript.com/2019/04/top-challenges-journalism-pr/)
+
+Here are the statistics observed when conducted through a survey:
+
+
+
+## Future of Journalism: Structured Journalism
+
++ We are a group of Tech-enthusiasts looking forward to changing how and what reaches you through shaping your news feed!
+  Journalism is shaping up to be more customer-oriented and we are working towards bringing that change. 
+  We will update this page as we go but for now, go ahead and read the new ways of news!
 
   [![BBC ideas](https://github.com/nervecentergarage/structured-journalism-developer-community/blob/main/Images/news.png)](https://youtu.be/5USw_7MKooU)
  
