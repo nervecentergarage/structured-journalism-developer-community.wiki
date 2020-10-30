@@ -1,9 +1,9 @@
 Welcome to the structured-journalism-developer-community wiki!
 # Contents:
-### 1. What is Journalism?
-### 2. How does Journalism work?
-### 3. Challenges in Journalism
-### 4. Future of Journalism: Structured Journalism
+> ### 1. What is Journalism?
+> ### 2. How does Journalism work?
+> ### 3. Challenges in Journalism
+> ### 4. Future of Journalism: Structured Journalism
 
 
 ## What is Journalism?
@@ -60,7 +60,7 @@ Some of the evolving changes in the field of journalism are –
 
 Here are the statistics observed when conducted through a survey:
 
-
+![Statistics](https://github.com/nervecentergarage/structured-journalism-developer-community/blob/main/Images/Top-challenges-in-journalism.jpg)
 
 ## Future of Journalism: Structured Journalism
 
