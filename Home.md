@@ -32,6 +32,26 @@ Wikis: Articles that any reader can add to or change.
 
 The best journalism is easy to read, and just sounds like a nice, smart person telling you something interesting.[Source](https://www.robertniles.com/journalism/)
 
+## How does Journalism work?
+
+**_What does a Journalist do?_**
+
+A journalist investigates, collects, and presents information as a news story that can be presented through newspapers, magazines, radio, television, and the internet.
+
+Journalism is a broad career with many opportunities. Within different areas of media (television, radio, newspapers, magazines, etc.), there are specialized tasks for journalists. Depending on the size of an organization, a journalist may work one or many of these tasks:
+
+_**Reporters**_ - are directly involved in the gathering of information. They conduct interviews, find sources, and pull together all the information needed to write a well-rounded news story. Reporters also present the information in a written or spoken form in news stories, documentaries, or feature articles. General reporters cover all kinds of news stories, but some may specialize in certain areas such as sports, politics, or lifestyle. Some reporters may work on staff for large news organizations, or as freelance writers, writing stories for whoever is paying them.
+
+_**Sub-editors**_ - take stories written by reporters and put them into a form that suits the special needs of their particular newspaper, magazine, or website. Sub-editors do not gather the information themselves but rather they concentrate on how existing stories can be better tailored to match a specific audience.
+
+_**Photojournalists**_ - use photography as a way of reporting the news. They may cover events with a reporter, taking photographs to represent a written story, or attend news events on their own, doing both jobs. A photojournalist must carry photographic equipment with them and must make decisions instantly in order to capture important events at the time they take place. At times, they may be exposed to physical danger, crowds, or harsh weather.
+
+_**The editor**_ - is in charge of deciding what goes in a newspaper, magazine, or news bulletin. He or she is responsible for the content that is to be written by the journalists and makes all final decisions.
+
+_**The news editor**_ - is the person in charge of all news journalists. They make all the decisions about what stories to cover and who will do the work. In large news organizations, the news editor may have a deputy, often referred to as the chief of staff, whose job is to assign reporters to selected stories.
+
+_**Feature writers**_ - write longer stories, which give more background to a news story. This type of writing involves a lot more in-depth research to give readers a lengthy and informative article.[Source](https://www.careerexplorer.com/careers/journalist/)
+
 ## Challenges in Journalism
 
 Some of the evolving changes in the field of journalism are – 
