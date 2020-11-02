@@ -52,6 +52,9 @@ _**The news editor**_ - is the person in charge of all news journalists. They ma
 
 _**Feature writers**_ - write longer stories, which give more background to a news story. This type of writing involves a lot more in-depth research to give readers a lengthy and informative article.[Source](https://www.careerexplorer.com/careers/journalist/)
 
+Here is a short video about a journalist work process:
+[![BBC ideas](https://github.com/nervecentergarage/structured-journalism-developer-community/blob/main/Images/news.png)](https://youtu.be/5USw_7MKooU)
+
 ## Challenges in Journalism
 
 Some of the evolving changes in the field of journalism are – 
@@ -64,7 +67,7 @@ Some of the evolving changes in the field of journalism are –
 
 4. News no longer is associated directly with the newsmakers. Now there are a lot of middlemen who handle the communications of their clients. They are PRs or celebrity managers and it becomes often important to cater to their needs also. Meeting their unending demands may come across as a difficult task. 
 
-5. Lastly, the newsroom is much more chaotic now. With numerous amounts of press releases pouring in from different sources, it’s essential that a journalist understands how to screen the important ones out of them. Picking the right news for your coverage or headline and touching the pulse of your audience is an art that journalists now need to become experts on. [SOURCE](https://yourstory.com/mystory/trends-challenges-in-journalism-media-industry-is--h9bq0nmhrv)
+5. Lastly, the newsroom is much more chaotic now. With numerous amounts of press releases pouring in from different sources, it’s essential that a journalist understands how to screen the important ones out of them. Picking the right news for your coverage or headline and touching the pulse of your audience is an art that journalists now need to become experts on. [Source](https://yourstory.com/mystory/trends-challenges-in-journalism-media-industry-is--h9bq0nmhrv)
 
 **_Apart from the above challenges, some other areas have also been revealed and statistics been attached below._**
 
@@ -76,7 +79,7 @@ Some of the evolving changes in the field of journalism are –
 
 **The atmospherics of trust**. When “asked journalists if the public lost or gained trust in the media over the last year, 63% feel the public lost trust. While this is still high, it’s the lowest it’s been in years.” [Note: it looks to me like the structure of this question changed from last year, which was a 5 point Likert scale].
 
-**A deluge of pitches**. “75% of journalists say fewer than a quarter of the pitches they receive are relevant or useful.”[SOURCE](https://www.swordandthescript.com/2019/04/top-challenges-journalism-pr/)
+**A deluge of pitches**. “75% of journalists say fewer than a quarter of the pitches they receive are relevant or useful.”[Source](https://www.swordandthescript.com/2019/04/top-challenges-journalism-pr/)
 
 Here are the statistics observed when conducted through a survey:
 
@@ -84,11 +87,10 @@ Here are the statistics observed when conducted through a survey:
 
 ## Future of Journalism: Structured Journalism
 
-+ We are a group of Tech-enthusiasts looking forward to changing how and what reaches you through shaping your news feed!
-  Journalism is shaping up to be more customer-oriented and we are working towards bringing that change. 
-  We will update this page as we go but for now, go ahead and read the new ways of news!
+In recent years to attract reader's attention as well as to provide enough information about facts in shorter time, numerous improvements been done on personalising news stories based readers mentality.
+Here is a short video to understand about Personalised news.
 
-  [![BBC ideas](https://github.com/nervecentergarage/structured-journalism-developer-community/blob/main/Images/news.png)](https://youtu.be/5USw_7MKooU)
+[![Personalized News](https://github.com/nervecentergarage/structured-journalism-developer-community/blob/main/Images/Personalised%20news%20formats.jpg)](https://www.youtube.com/watch?v=PowAJrCuh9c&ab_channel=BBCResearch%26Development)
  
 + Here we provide information on the wiki links on structured journalism and its related work.
 
