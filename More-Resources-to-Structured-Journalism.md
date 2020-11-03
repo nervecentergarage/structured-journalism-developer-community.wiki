@@ -11,5 +11,3 @@ A series of lo-fi and fully functional prototypes for mobile devices that addres
 # News Storyline
 
 The News Storyline Ontology is a generic model for describing and organizing the stories news organizations tell. The ontology is intended to be flexible to support any given news or media publisher's approach to handling news stories. At the heart of the ontology, is the concept of Storyline. As a nuance of the English language, the word 'story' has multiple meanings. In news organizations, a story can be an individual piece of content, such as an article or news report. It can also be the editorial view on events occurring in the world.[Learn more](https://www.bbc.co.uk/ontologies/storyline).
-
-
