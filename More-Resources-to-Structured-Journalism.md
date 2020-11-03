@@ -11,3 +11,11 @@ A series of lo-fi and fully functional prototypes for mobile devices that addres
 # News Storyline
 
 The News Storyline Ontology is a generic model for describing and organizing the stories news organizations tell. The ontology is intended to be flexible to support any given news or media publisher's approach to handling news stories. At the heart of the ontology, is the concept of Storyline. As a nuance of the English language, the word 'story' has multiple meanings. In news organizations, a story can be an individual piece of content, such as an article or news report. It can also be the editorial view on events occurring in the world.[Learn more](https://www.bbc.co.uk/ontologies/storyline).
+
+# Personalised News
+
+In recent years to attract the reader's attention as well as to provide enough information about facts in a shorter time, numerous improvements been done on personalizing news stories based reader's mentality. Here is a short video to understand Personalised news.
+
+Here is a short video to understand Personalised news.
+
+[![Personalized News](https://github.com/nervecentergarage/structured-journalism-developer-community/blob/main/Images/Personalised%20news%20formats.jpg)](https://www.youtube.com/watch?v=PowAJrCuh9c&ab_channel=BBCResearch%26Development)
