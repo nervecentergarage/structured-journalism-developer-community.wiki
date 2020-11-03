@@ -87,8 +87,8 @@ Here are the statistics observed when conducted through a survey:
 
 ## Future of Journalism: Structured Journalism
 
-In recent years to attract reader's attention as well as to provide enough information about facts in shorter time, numerous improvements been done on personalising news stories based readers mentality.
-Here is a short video to understand about Personalised news.
+In recent years to attract the reader's attention as well as to provide enough information about facts in a shorter time, numerous improvements been done on personalizing news stories based reader's mentality.
+Here is a short video to understand Personalised news.
 
 [![Personalized News](https://github.com/nervecentergarage/structured-journalism-developer-community/blob/main/Images/Personalised%20news%20formats.jpg)](https://www.youtube.com/watch?v=PowAJrCuh9c&ab_channel=BBCResearch%26Development)
  
