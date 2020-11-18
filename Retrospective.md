@@ -48,7 +48,7 @@
 - CTA were placed well. 
 
 ##### GitHub Pages : What was difficult/unexpected
-- Majority of the work was done as planned however maintaining the page responsiveness was overlooked considering that it will not be affected. Although the work around did not take more than a day's effort, it is a good point to "consider code for responsiveness". 
+- Majority of the work was done as planned however maintaining the page responsiveness was overlooked considering that it will not be affected. Although the work around did not take more than a day's effort, it is a good point to consider "code for responsiveness". 
 - The animation video editing and upload could make page a little heavy to load , so it is not known yet. 
 - Pre-resize images could be a good option to make page less heavy. We will look into that. 
 - Code cleanup is often overlooked but necessary. 
